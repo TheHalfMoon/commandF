@@ -207,7 +207,7 @@ jobs:
           print(json.dumps(proof, indent=2, sort_keys=True))
           PY
       - name: Audit workflows and Actions with zizmor
-        uses: zizmorcore/zizmor-action@3dc1ecc9bcb9e94e9b2c709687979e1298497054 # v0.6.2 / zizmor 1.29.0
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.6.2 / zizmor 1.29.0
         with:
           inputs: .
           collect: all
